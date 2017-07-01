@@ -1,6 +1,6 @@
 ## Use case Diagram
 
-  [[images/bruh]]
+  [[images/bruh.jpg]]
 
 The system has two views-Teacher view and Student view.The teacher uploads an
 annotated question template which is then downloaded by the student.The student fills in
