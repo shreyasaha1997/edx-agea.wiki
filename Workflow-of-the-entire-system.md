@@ -1,65 +1,65 @@
 ## Logical Structure of data
 
-[[bruh2]]
+[[images/bruh2]]
 
 ## Steps to be followed by the student
 
 1. Log into the student's view and enter your course.
  
- [[ash]]
+ [[images/ash]]
 
 2. Choose your answer file through the browse button.
- [[mes]]
+ [[images/mes]]
 Now,upload it.
 
 3. Your grade will be displayed along with the number of attempts you have left.
 
-[[shr]]
+[[images/shr]]
 
 4. You can view your progress in the progress bar.
 
-[[progress]]
+[[images/progress]]
 
 ## Steps to be followed by the teacher
 
 1. Create a course.Go o its advanced settings and add the following xblock 'agea' in its advanced module list.
 
-[[1]]
+[[images/1]]
 
 2. Now go back to your course and create sections,subsections and units as required.On selecting a particular unit,
 you need to choose your required XBlock.In our case,it is 'Excel Autograded Assignment'.
 
-[[8]]
+[[images/8]]
 
 3. The teacher is shown a default structure of the student view.Click on the edit button at the top right corener.
 
-[[start]]
+[[images/start]]
 
 4. Now,you get need to fill in all the input fields,ie the Question Title,Question Text,Maximum Score,Problem Weight and Maximum atempts.
 
-[[teach3]]
+[[images/teach3]]
 
 5. Since you have not uploaded any question file yet,the following is displayed.
 
-[[bla1]]
+[[images/bla1]]
 
 6. Select a suitable question file using the browse button.Say,the name of your question file is annotated.xlsx.
 
-[[bla2]]
+[[images/bla2]]
 
 7. Upload a suitable question file.You can also change it or download it if you want to.
 
-[[zaeee]]
+[[images/zaeee]]
 
 8. In a similar manner upload your solution file.
 
-[[teacher2]]
+[[images/teacher2]]
 
 9. Save and publish your changes.
 
 10. You can view the grades of the students in the grade book.
 
-[[grades]]
+[[images/grades]]
 
 ## User Requirement
 The Student and the Teacher are expected to be Internet literate and be able to use a
