@@ -10,48 +10,48 @@
  \includegraphics[totalheight=7cm]{ash}
  
 
-2. Choose your answer file through the browse button.
+1. Choose your answer file through the browse button.
  \includegraphics[totalheight=7cm]{mes}
 Now,upload it.
 
-3.Your grade will be displayed along with the number of attempts you have left.
+3. Your grade will be displayed along with the number of attempts you have left.
 \includegraphics[totalheight=8cm]{shr}
 
-4.You can view your progress in the progress bar.
+4. You can view your progress in the progress bar.
 \
 \includegraphics[totalheight=7cm]{progress}
 
 ## Steps to be followed by the teacher
 
-1.Create a course.Go o its advanced settings and add the following xblock 'agea' in its advanced module list.
+1. Create a course.Go o its advanced settings and add the following xblock 'agea' in its advanced module list.
 
 \includegraphics[totalheight=7cm]{1}
 
-2.Now go back to your course and create sections,subsections and units as required.On selecting a particular unit,
+2. Now go back to your course and create sections,subsections and units as required.On selecting a particular unit,
 you need to choose your required XBlock.In our case,it is 'Excel Autograded Assignment'.
 
 \includegraphics[totalheight=3cm]{8}
 
-3.the teacher is shown a default structure of the student view.Click on the edit button at the top right corener.
+3. The teacher is shown a default structure of the student view.Click on the edit button at the top right corener.
 \includegraphics[totalheight=10cm]{start}
 
 
-4.Now,you get need to fill in all the input fields,ie the Question Title,Question Text,Maximum Score,Problem Weight and Maximum atempts.
+4. Now,you get need to fill in all the input fields,ie the Question Title,Question Text,Maximum Score,Problem Weight and Maximum atempts.
 
 \includegraphics[totalheight=7cm]{teach3}
 
-5.Since you have not uploaded any question file yet,the following is displayed.
+5. Since you have not uploaded any question file yet,the following is displayed.
 \includegraphics[totalheight=5cm]{bla1}
 
-6.Select a suitable question file using the browse button.Say,the name of your question file is annotated.xlsx.
+6. Select a suitable question file using the browse button.Say,the name of your question file is annotated.xlsx.
 
 \includegraphics[totalheight=5cm]{bla2}
 
-7.Upload a suitable question file.You can also change it or download it if you want to.
+7. Upload a suitable question file.You can also change it or download it if you want to.
 
 \includegraphics[totalheight=6cm]{zaeee}
 
-8.In a similar manner upload your solution file.
+8. In a similar manner upload your solution file.
 
 \includegraphics[totalheight=6cm]{teacher2}
 
