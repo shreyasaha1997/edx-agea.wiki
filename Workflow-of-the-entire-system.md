@@ -10,7 +10,7 @@
  \includegraphics[totalheight=7cm]{ash}
  
 
-1. Choose your answer file through the browse button.
+2. Choose your answer file through the browse button.
  \includegraphics[totalheight=7cm]{mes}
 Now,upload it.
 
@@ -18,7 +18,7 @@ Now,upload it.
 \includegraphics[totalheight=8cm]{shr}
 
 4. You can view your progress in the progress bar.
-\
+
 \includegraphics[totalheight=7cm]{progress}
 
 ## Steps to be followed by the teacher
@@ -56,7 +56,7 @@ you need to choose your required XBlock.In our case,it is 'Excel Autograded Assi
 \includegraphics[totalheight=6cm]{teacher2}
 
 
-9.Save and publish your changes.
+9. Save and publish your changes.
 
 10. You can view the grades of the students in the grade book.
 
