@@ -1,5 +1,7 @@
 ## Current state of online learning:
 
+[[images/snappy.png]]
+
 An online course is defined as one in which at least 80 of the course content is 
 delivered online.  Face to face instruction includes courses in which zero to 29% 
 of the content is delivered online; this category includes both traditional and web 
