@@ -1,6 +1,6 @@
 ## Logical Structure of data
 
-[[images/bruh2.jpg]]
+
 
 ## Steps to be followed by the student
 
